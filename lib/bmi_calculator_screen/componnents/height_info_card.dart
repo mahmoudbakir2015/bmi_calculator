@@ -28,7 +28,7 @@ Widget buildHeightInfoCard({
           children: [
             Text(
               "$height",
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 30,
                 fontWeight: FontWeight.bold,
               ),

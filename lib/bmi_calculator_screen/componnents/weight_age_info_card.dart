@@ -20,15 +20,15 @@ Widget buildWghtAgeCard({
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text(
-            "$text",
-            style: TextStyle(
+            text,
+            style: const TextStyle(
               fontWeight: FontWeight.bold,
               fontSize: 30,
             ),
           ),
           Text(
             "$num",
-            style: TextStyle(
+            style: const TextStyle(
               fontSize: 30,
               fontWeight: FontWeight.bold,
             ),
@@ -39,21 +39,21 @@ Widget buildWghtAgeCard({
               FloatingActionButton(
                 heroTag: tagSub,
                 mini: true,
-                child: Icon(
+                onPressed: sub,
+                child: const Icon(
                   Icons.remove,
                 ),
-                onPressed: sub,
               ),
-              SizedBox(
+              const SizedBox(
                 width: 30,
               ),
               FloatingActionButton(
                 heroTag: tagAdd,
                 mini: true,
-                child: Icon(
+                onPressed: add,
+                child: const Icon(
                   Icons.add,
                 ),
-                onPressed: add,
               ),
             ],
           ),
