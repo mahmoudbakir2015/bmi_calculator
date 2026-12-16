@@ -1,16 +1,25 @@
-# bmi_calculator
+# 📏 BMI Calculator
 
-A new Flutter project.
+**Measurements** · **BMI calculation** · **Result screen**
 
-## Getting Started
+Enter your measurements and see the BMI result on a separate screen. A small Flutter project for practicing input controls and screen navigation.
 
-This project is a starting point for a Flutter application.
+## From input to result
 
-A few resources to get you started if this is your first Flutter project:
+- Pick gender, height, weight and age
+- A result screen with the calculated BMI
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+**Screen flow**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```text
+Height and weight → BMI formula → Result screen
+```
+
+## 🛠️ Try it locally
+
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
